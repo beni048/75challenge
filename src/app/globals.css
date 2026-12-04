@@ -254,6 +254,20 @@ body > main {
   user-select: none;
 }
 
+.footer-attribution-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: color 0.15s ease;
+}
+
+.footer-attribution-link:hover {
+  color: var(--text-primary);
+}
+
 /* Background Atmosphere */
 body::before {
   content: '';

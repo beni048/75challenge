@@ -63,6 +63,7 @@ const en = {
   'footer.copyright': '© {year}',
   'footer.brand': '75 Challenge. For everyone getting back on track, together.',
   'footer.tagline': 'Your habits, your pace.',
+  'footer.attribution': 'A <link>webjamin</link> website',
 
   // Landing hero
   'hero.badge': "Let's get on Track",
@@ -599,6 +600,7 @@ const de: Record<TranslationKey, string> = {
   'footer.copyright': '© {year}',
   'footer.brand': '75 Challenge. Für alle, die zusammen wieder reinkommen.',
   'footer.tagline': 'Deine Routinen, dein Tempo.',
+  'footer.attribution': 'Eine Website von <link>webjamin</link>',
   'hero.badge': 'Let\'s go',
   'hero.titleLead': 'Challenge dich selbst —',
   'hero.titleAccent': 'zusammen',

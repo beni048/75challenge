@@ -6,6 +6,7 @@ import { MIN_RULES, MAX_RULES } from '@/lib/rules-policy';
 import HypeButton from '@/components/HypeButton';
 import HelpFeedback from '@/components/HelpFeedback';
 import SiteHeader from '@/components/SiteHeader';
+import SiteFooter from '@/components/SiteFooter';
 
 // Mock canvas-confetti
 vi.mock('canvas-confetti', () => ({
@@ -170,6 +171,16 @@ describe('UI Components', () => {
       fireEvent.click(screen.getByRole('button', { name: /open menu/i }));
       fireEvent.keyDown(document, { key: 'Escape' });
       expect(panel()).toBeNull();
+    });
+  });
+
+  describe('SiteFooter', () => {
+    it('renders the webjamin attribution link with external attributes', () => {
+      render(<SiteFooter />);
+      const link = screen.getByRole('link', { name: 'webjamin' });
+      expect(link).toHaveAttribute('href', 'https://webjamin.ch');
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     });
   });
 });
